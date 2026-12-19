@@ -1,5 +1,11 @@
-checks:
+checks: # these run at the same time, and the image is built once all have passed
+  - name: lint
+    image: node:26-alpine
+    run: for file in src/*.js test/*.js integration/*.js; do node --check "$file" || exit 1; done
   - name: unit-tests
-    image: node:24-alpine
+    image: node:26-alpine
     run: npm test
+  - name: integration-tests
+    image: node:26-alpine
+    run: npm run test:integration
 smoke: { port: 8080, path: /health }
