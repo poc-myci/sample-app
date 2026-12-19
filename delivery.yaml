@@ -1,0 +1,5 @@
+checks:
+  - name: unit-tests
+    image: node:24-alpine
+    run: npm test
+smoke: { port: 8080, path: /health }

@@ -1,3 +1,3 @@
 # sample-app
 
-An ordinary app that is released by the [`delivery`](https://github.com/poc-myci/delivery) proof of concept. It will hold source code, a Dockerfile, `delivery.yaml` and one generated workflow file.
+An ordinary app that is released by the [`delivery`](https://github.com/poc-myci/delivery) proof of concept. `delivery.yaml` is all that its team writes about CI/CD. The platform created the files in `.github/workflows`.
