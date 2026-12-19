@@ -1,1 +1,10 @@
-{ "name": "sample-app", "private": true, "type": "module", "scripts": { "start": "node src/main.js", "test": "node --test" } }
+{
+  "name": "sample-app",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node --test test/*.test.js",
+    "test:integration": "node --test integration/*.test.js"
+  }
+}
