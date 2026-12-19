@@ -3,3 +3,5 @@ updates:
   - package-ecosystem: docker
     directory: /
     schedule: { interval: weekly }
+    ignore:
+      - { dependency-name: node, versions: [25.x] } # its npm has a critical vulnerability
