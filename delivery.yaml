@@ -16,6 +16,7 @@ runtime:
   replicas: { prod: 2 }
   resources: { cpu: 50m, memory: 128Mi }
   env: # the greeting says it, so that everybody can see which settings an environment has
+    all: { UPLOADS_BUCKET_ARN: "${terraform.bucket_arn}" } # an output of infra/
     dev: { PLACE: dev }
     staging: { PLACE: staging }
     prod: { PLACE: prod }
