@@ -1,6 +1,6 @@
 import { createServer } from 'node:http';
 
-export const greet = (name) => `Hello, ${name || 'world'}`;
+export const greet = (name, place = process.env.PLACE) => `Hello, ${name || 'world'}${place ? ` from ${place}` : ''}`;
 
 export const app = createServer((req, res) => {
   const { pathname, searchParams } = new URL(req.url, 'http://localhost');
