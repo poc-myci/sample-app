@@ -10,5 +10,5 @@ checks: # these run at the same time, and the image is built once all have passe
     run: npm run test:integration
 smoke: { port: 8080, path: /health }
 postDeploy: # runs in the cluster after each deploy
-  run: wget -qO- "$APP_URL/?name=Test" | grep "Goodbye, Test"
+  run: wget -qO- "$APP_URL/?name=Test" | grep "Hello, Test"
   timeoutMinutes: 2
