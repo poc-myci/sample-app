@@ -6,4 +6,6 @@ Every merge to `main` is released to dev, and then to staging once it works in d
 
 When the tests after a deploy fail, users stay on the old version. The platform puts the last good release back in `gitops`, and the next environment stays closed.
 
+The app has a bucket of its own in each environment, described in `infra/`. `/bucket` shows which one it got.
+
 To go back to an earlier release, an approver runs the workflow `delivery` by hand, from the Actions page.

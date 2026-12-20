@@ -21,4 +21,5 @@ const get = async (path) => {
 
 test('greets the name in the query', async () => assert.deepEqual(await get('/?name=Ana'), [200, 'Hello, Ana\n']));
 test('reports that it is healthy', async () => assert.deepEqual(await get('/health'), [200, 'ok\n']));
+test('has no bucket outside of an environment', async () => assert.deepEqual(await get('/bucket'), [200, 'none\n']));
 test('does not know other paths', async () => assert.equal((await get('/nope'))[0], 404));
