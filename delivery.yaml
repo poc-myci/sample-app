@@ -13,7 +13,7 @@ access: # nobody else reaches it
   public: true
   callers: [second-app]
 postDeploy: # runs in the cluster after each deploy
-  run: wget -qO- "$APP_URL/?name=Test" | grep "Hello, Test"
+  run: wget -qO- "$APP_URL/?name=Test" | grep "Goodbye, Test"
   timeoutMinutes: 2
 runtime:
   replicas: { prod: 2 }
